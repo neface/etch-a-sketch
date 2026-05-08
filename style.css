@@ -1,0 +1,19 @@
+#grid-size-btn {
+    margin: 10px;
+}
+
+#container {
+    display: flex;
+    flex-wrap: wrap;
+    width: 500px;
+    height: 500px;
+    pointer-events: none;
+}
+
+
+
+.grid-cell {
+    border: 1px solid black;
+    box-sizing: border-box;
+    pointer-events: auto;
+}
